@@ -6,7 +6,7 @@ Each Principal can have a set of Session Handlers, Private Information or Modifi
 
 ## Session Handlers
 
-Session Handlers are responsible for managing a user's Session.
+Session Handlers are responsible for managing a user's Session. That is, how to properly identify a Principal's request, and where to insert its Session information, or Session Token.
 
 ![](INSERT IMAGE OF SESSION HANDLER)
 
@@ -60,7 +60,7 @@ By specifying the user's Private Information, Authorize is better able to determ
 
 ## Modifiers
 
-You can create specific Principal Request Modifiers, allowing you to change a Principal's Request before being sent to the server.
-These modifiers are applied AFTER the GLOBAL MODIFIERS.
+Modifiers allow the user to freely modify the requests sent by Authorize. You can create specific Principal Request Modifiers, which are per-Principal Modifiers, allowing you to change a Principal's Request before being sent to the server.
+These modifiers are applied AFTER the GLOBAL MODIFIERS (Information about Global Modifiers available at Configuration - Modifiers)
 
-(More info in the Configuration page, which details the Modifiers in greater detail)
+(Detailed info about Modifiers in Configuration - Modifiers)
