@@ -4,6 +4,8 @@ Authorize is a Burp Extension, built in Java, aimed at helping identifying Autho
 
 It intercepts Burp requests, and performs an authenticated request - for each specified Principal (User) - and analyzes the server's response, identifying the Enforcement Status of the Principal's request (basically, if the response contains unauthorized information or an unauthorized action was successfully performed)
 
+(Inspired by Autorize and AuthMatrix)
+
 ## Features
 
 **Persistent Proxy History and Settings**
