@@ -6,7 +6,7 @@ The Configuration tab allows the user to configure global rules for Authorize. T
 
 Modifiers allow the user to freely modify the requests sent by Authorize. These modifers are Global Modifiers, meaning that they will be applied to ALL requests beforebeing sent to the server.
 
-![](INSERT MODIFIERS)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/configurationTab.png)
 
 Authorize currently supports the following Modifier operations:
 * Add
@@ -31,19 +31,19 @@ Authorize currently supports the following Modifier operations:
   * URL Parameter in Body
   * JSON Parameter
 
-![](INSERT MODIFIERS LOCATIONS)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/modifier_types.png)
 
 ## Enforcement Rules
 
 Enforcement Rules specify how responses
 
-![](INSERT ENFORCEMENT RULES)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/enforcement-rules.PNG)
 
 ## Interception Rules
 
 Interception rules specify which HTTP Messages Authorize should intercept. This is divided into two types - HTTP Message Rules and Tool Rules.
 
-![](INSERT INTERCEPTION RULES)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules.PNG)
 
 ### HTTP Message Rules
 
@@ -66,7 +66,7 @@ HTTP Message Rules is able to examine the following locations
   * Body
   * Status Code
 
-![](INSERT HTTP Message Rules types)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules_locations.png)
 
 ### Tool Rules
 
@@ -84,6 +84,19 @@ Tool Rules currently supports the following tools:
 
 ## Content Similarity Rule
 
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-rule.PNG)
+
 This was added as an attempt at minimizing the amount of Unknown Enforcement Status' when Authorize cannot correctly determine if the server's response contains any unauthorized information, indicative of a possible Authorization or Access Control flaw.
+
+It currently implements the following algorithms:
+* Jaro Winkler Distance
+* Jaccard Distance
+* Cosine Distance
+* Equals
+* Hamming Distance
+* Levenshtein Distance
+
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-rule_algorithms.png)
+
 
 If you wish, you can simply ignore this functionality, as the default setting is to simply check if the original Message's Response Body is equal to the Principal's Response body.
