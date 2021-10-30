@@ -4,6 +4,10 @@ The Principals tab allows for the configuration of Principals, or more commonly 
 
 Each Principal can have a set of Session Handlers, Private Information or Modifiers, which are specified in their respective section, each with a different purpose.
 
+It includes the default principals:
+* No Auth - Represents a Principal that is unauthorized - Automatically removes Cookies and Authorization Header.
+* Anonymous - Represents an Anonymous or Normal user.
+
 ## Session Handlers
 
 Session Handlers are responsible for managing a user's Session. That is, how to properly identify a Principal's request and where to insert its Session information, or Session Token.
