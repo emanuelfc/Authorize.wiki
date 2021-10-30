@@ -2,7 +2,7 @@
 
 Authorize is a Burp Extension, built in Java, aimed at helping identifying Authorization and Access Control flaws, and any other where it may apply.
 
-It intercepts Burp requests, and performs an authenticated request - for each specified Principal (User) - and analyzes the server's response, identifying the Enforcement Status of the Principal's request.
+It intercepts Burp requests, and performs an authenticated request - for each specified Principal (User) - and analyzes the server's response, identifying the Enforcement Status of the Principal's request (basically, if the response contains unauthorized information or an unauthorized action was successfully performed)
 
 ## Features
 
