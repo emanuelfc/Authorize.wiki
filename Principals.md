@@ -6,7 +6,7 @@ Each Principal can have a set of Session Handlers, Private Information or Modifi
 
 ## Session Handlers
 
-Session Handlers are responsible for managing a user's Session. That is, how to properly identify a Principal's request, and where to insert its Session information, or Session Token.
+Session Handlers are responsible for managing a user's Session. That is, how to properly identify a Principal's request and where to insert its Session information, or Session Token.
 
 ![](INSERT IMAGE OF SESSION HANDLER)
 
