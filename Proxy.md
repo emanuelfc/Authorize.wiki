@@ -34,7 +34,7 @@ These are color coded for better readability and faster analysis.
 
 ![](INSERT LEVELS OF ENFORCEMENT STATUS HERE)
 
-There are currently X Enforcement levels:
+There are currently 6 Enforcement levels:
 * Authorized - The Principal request was authorized. This may be a result of the response containing Private Information of other Principals, or the its body is equal to the original intercepted request.
 Unauthorized - The Principal request was unsuccessful as result of triggering one of the Enforcement Rules.
 * Unknown - Authorize is not able to successfully determine is the Principal's request was successful or not - it is up to the user to manually analyze. May be a result of the response not triggering any of the Enforcement Rules, its body not being equal to the original request, or not being to identify any Private Information of other Principals in the response.
