@@ -4,7 +4,7 @@ The proxy, located in the proxy tab, is the main component used to analyze Autho
 
 The table can be divided in two sections:
 * Message
-* Principal Messages and Authorization
+* Principal Messages
 
 ![](INSERT PROXY TAB PAINTED DIVIDING THE SECTIONS)
 
@@ -21,7 +21,7 @@ The Message section simply details all of the original information of the origin
 Clicking any of the rows on the table, and a Message section column (ID, Host, Method, URL, Status, Time) will display the selected Message's Request and Response in the Request and Response viewer.
 
 
-## Principal Messages and Authorization
+## Principal Messages (and Enforcement Status)
 
 Principal Messages - their Requests and Responses, are located in its respective column, identified by their name
 
