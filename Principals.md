@@ -10,6 +10,47 @@ Session Handlers are responsible for managing a user's Session.
 
 ![](INSERT IMAGE OF SESSION HANDLER)
 
+Authorize currently supports 2 types of Session Handlers: Cookies and Match & Replace.
+
+### Cookies
+
+![](INSERT IMAGE OF COOKIES SESSION HANDLER)
+
+The user can specify cookies for the selected Principal, which will be inserted when creating the Principal's request. If the request contains cookies with the same name, Authorize will update the request cookies values with the ones in the Cookies Session Handler. Additionally, it will not delete any extra cookies, keeping them in the Principal's request.
+
+Cookies are automatically updated from each "Set-Cookie".
+
+### Match & Replace
+
+You can also add a Match & Replace based Session Handler, which, as the name implies, will simply perform a Match & Replace action in order to insert the Principal's Session Token in its request.
+
+![](INSERT IMAGE OF MATCH & REPLACE SESSION HANDLER)
+
+It currently supports the following Match & Replace operations:
+* Body
+* Cookie
+* Header (Value)
+* JSON Parameter (Value)
+* Request
+* URL Parameter (Value)
+* URL Parameter in Body (Value)
+
+
+![](INSERT IMAGE OF MATCH & REPLACE SESSION HANDLER TYPES)
+
+Another feature of the Match & Replace Session Handler is its ability to dynamically update its Session Token (the replace value) whenever possible, if enabled.
+To do this add a response session extractor, by clicking the button "Add Response Session Extractor", which will enable new section, allowing you the specify how to extract the the session handler's session token.
+
+![](INSERT IMAGE OF MATCH & REPLACE SESSION RESPONSE SESSION EXTRACTOR)
+
+It currently supports the following types:
+* Body
+* Cookie
+* Header (Value)
+* JSON Parameter (Value)
+
+![](INSERT IMAGE OF MATCH & REPLACE SESSION RESPONSE SESSION EXTRACTOR TYPES)
+
 ## Private Information
 
 Users may have Private Information, which may or may not be exclusive to them but currently we assume that only the user is able to access this data.
@@ -22,4 +63,4 @@ By specifying the user's Private Information, Authorize is better able to determ
 You can create specific Principal Request Modifiers, allowing you to change a Principal's Request before being sent to the server.
 These modifiers are applied AFTER the GLOBAL MODIFIERS.
 
-![](INSERT IMAGE OF SESSION HANDLER)
+(More info in the Configuration page, which details the Modifiers in greater detail)
