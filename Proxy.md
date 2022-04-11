@@ -32,9 +32,7 @@ Clicking any of the rows on the table, and one of the Users column will display 
 The Users Message cells contain the Message Enforcement Status - indicating the level of enforcement detected after analyzing the message, or simply, the Authorization Status indicating if the user's Request was authorized or not.
 These are color coded for better readability and faster analysis.
 
-![](INSERT LEVELS OF ENFORCEMENT STATUS HERE)
-
-There are currently 6 Enforcement levels:
+There are currently 12 Enforcement levels:
 * Authorized: The User request was authorized. This may be a result of the response containing Private Information of other Users, or similar/equal Responses.
 * Authorized - Equal Content: The User request was authorized. The Response's Body is equal (byte comparison) to the senders Response.
 * Authorized - Similar Content: The User request was authorized. The Response's Body is similar (the % values can be changed in the Content Similary Section) to the senders Response.
