@@ -4,9 +4,9 @@ The Configuration tab allows the user to configure global rules for Authorize. T
 
 ## Modifiers
 
-Modifiers allow the user to freely modify the requests sent by Authorize. These modifers are Global Modifiers, meaning that they will be applied to ALL requests beforebeing sent to the server.
+Modifiers allow the user to freely modify the requests sent by Authorize. These modifiers are Global Modifiers, meaning that they will be applied to ALL requests before being sent to the server.
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/configurationTab.png)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/configuration-tab.png)
 
 Authorize currently supports the following Modifier operations:
 * Add
@@ -31,19 +31,19 @@ Authorize currently supports the following Modifier operations:
   * URL Parameter in Body
   * JSON Parameter
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/modifier_types.png)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/modifier-types.png)
 
 ## Enforcement Rules
 
 Enforcement Rules specify how responses
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/enforcement-rules.PNG)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/enforcement-rules-section.PNG)
 
 ## Interception Rules
 
 Interception rules specify which HTTP Messages Authorize should intercept. This is divided into two types - HTTP Message Rules and Tool Rules.
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules.PNG)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules-add-rule.PNG)
 
 ### HTTP Message Rules
 
@@ -66,7 +66,7 @@ HTTP Message Rules is able to examine the following locations
   * Body
   * Status Code
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules_locations.png)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules-add-rule.png)
 
 ### Tool Rules
 
@@ -84,7 +84,7 @@ Tool Rules currently supports the following tools:
 
 ## Content Similarity Rule
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-rule.PNG)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-section.PNG)
 
 This was added as an attempt at minimizing the amount of Unknown Enforcement Status' when Authorize cannot correctly determine if the server's response contains any unauthorized information, indicative of a possible Authorization or Access Control flaw.
 
@@ -96,7 +96,7 @@ It currently implements the following algorithms:
 * Hamming Distance
 * Levenshtein Distance
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-rule_algorithms.png)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-section-showing-algorithms.png)
 
 
 If you wish, you can simply ignore this functionality, as the default setting is to simply check if the original Message's Response Body is equal to the Principal's Response body.
