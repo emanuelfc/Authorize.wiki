@@ -2,11 +2,13 @@
 
 The Configuration tab allows the user to configure global rules for Authorize. These rules are applied to all respective requests or responses of Authorize.
 
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/configuration-tab.png)
+
 ## Modifiers
 
 Modifiers allow the user to freely modify the requests sent by Authorize. These modifiers are Global Modifiers, meaning that they will be applied to ALL requests before being sent to the server.
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/configuration-tab.png)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/modifier-types.jpg)
 
 Authorize currently supports the following Modifier operations:
 * Add
@@ -31,8 +33,6 @@ Authorize currently supports the following Modifier operations:
   * URL Parameter in Body
   * JSON Parameter
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/modifier-types.png)
-
 ## Enforcement Rules
 
 Enforcement Rules specify how responses
@@ -43,11 +43,13 @@ Enforcement Rules specify how responses
 
 Interception rules specify which HTTP Messages Authorize should intercept. This is divided into two types - HTTP Message Rules and Tool Rules.
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules-add-rule.PNG)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules-section.PNG)
 
-### HTTP Message Rules
+### HTTP Message Rule
 
-HTTP Message Rules specify which types of HTTP Messages, Requests or Responses, should be intercepted by Authorize
+HTTP Message Rules specify which types of HTTP Messages, Requests or Responses, should be intercepted by Authorize.
+
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules-add-rule.jpg)
 
 HTTP Message Rules is able to examine the following locations
 
@@ -66,8 +68,6 @@ HTTP Message Rules is able to examine the following locations
   * Body
   * Status Code
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/interception-rules-add-rule.png)
-
 ### Tool Rules
 
 Burp contains a wide array of Tools which can be intercepted by Authorize. By default it only intercepts proxy messages.
@@ -84,7 +84,7 @@ Tool Rules currently supports the following tools:
 
 ## Content Similarity Rule
 
-![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-section.PNG)
+![](https://github.com/emanuelfc/Authorize/blob/main/static/screenshots/content-similarity-section.png)
 
 This was added as an attempt at minimizing the amount of Unknown Enforcement Status' when Authorize cannot correctly determine if the server's response contains any unauthorized information, indicative of a possible Authorization or Access Control flaw.
 
